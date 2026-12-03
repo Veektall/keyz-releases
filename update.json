@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.3",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.7.3.apk",
-  "sha256": "3ae67b890b3cf1605cd56c90deb7be6c9a31cf43373b530e0f2dd77c09175342",
-  "size": 3372275,
-  "notes": "Long dictation now gets fully polished with paragraphs. Pidgin stays Pidgin. Wrong-language transcripts are retried. New: Settings > Voice typing > Fix my grammar too (off by default)."
+  "versionCode": 14,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.8.apk",
+  "sha256": "6eb69db48700e62873454c4ab0e998f6969208de02e3444b0877973fb8c151e5",
+  "size": 3388659,
+  "notes": "Learn from my chats: share a WhatsApp export to Keyz (or Settings > Learn from my chats > Import) and it learns only your own messages, on your phone. Long-press the mic to pick Polish + grammar, Polish, or Fast."
 }
