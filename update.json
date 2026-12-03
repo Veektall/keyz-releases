@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7.2",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.7.2.apk",
-  "sha256": "24ac5af173597c3d8b6f88b0c67bfbadb550c3553b8abeb9597c1aeaf5da934a",
-  "size": 3368179,
-  "notes": "Voice accuracy restored (full-quality audio, whole-clip transcription, careful polish). Stronger whisper and soft-voice boost."
+  "versionCode": 13,
+  "versionName": "1.7.3",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.7.3.apk",
+  "sha256": "3ae67b890b3cf1605cd56c90deb7be6c9a31cf43373b530e0f2dd77c09175342",
+  "size": 3372275,
+  "notes": "Long dictation now gets fully polished with paragraphs. Pidgin stays Pidgin. Wrong-language transcripts are retried. New: Settings > Voice typing > Fix my grammar too (off by default)."
 }
