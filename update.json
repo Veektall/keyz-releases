@@ -1,0 +1,8 @@
+{
+  "versionCode": 9,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.6.apk",
+  "sha256": "d6a847e3c550a9b9a3231670088c46795dca26b94bcda1218c2695ca1fa31f2f",
+  "size": 1905840,
+  "notes": "Self-updates: Keyz now updates itself quietly. Plus the 1.5 fixes."
+}
