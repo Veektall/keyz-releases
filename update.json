@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.7.apk",
-  "sha256": "6f768065c9bbbd9953ef286fdee4286706032d44d4444728cda01d372cb42a42",
+  "versionCode": 11,
+  "versionName": "1.7.1",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.7.1.apk",
+  "sha256": "4371043011ef9bca2f285262c384c1cc14956d93605c7b26e7d73917f691f2b7",
   "size": 3364083,
-  "notes": "Faster voice (about 1 s wait), whisper boost, instant Fix grammar, smarter predictions."
+  "notes": "Tools grid tidied: Switch keyboard removed (hold the emoji key instead). Plus 1.7: faster voice, instant Fix grammar, smarter predictions."
 }
