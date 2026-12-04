@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.8.apk",
-  "sha256": "6eb69db48700e62873454c4ab0e998f6969208de02e3444b0877973fb8c151e5",
-  "size": 3388659,
-  "notes": "Learn from my chats: share a WhatsApp export to Keyz (or Settings > Learn from my chats > Import) and it learns only your own messages, on your phone. Long-press the mic to pick Polish + grammar, Polish, or Fast."
+  "versionCode": 15,
+  "versionName": "1.8.1",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.8.1.apk",
+  "sha256": "11495e8f6e9280f0188bd6a0912f36860040c916d3e49875517f0c7165fdcabd",
+  "size": 3396851,
+  "notes": "Voice typing now runs the full 10 minutes (quiet mic no longer stops it early). Fixes: stray full stops, auto-capital at the start of chat fields, junk next-word guesses, 'a d' becomes 'and'."
 }
