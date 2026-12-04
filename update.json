@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.8.1",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.8.1.apk",
-  "sha256": "11495e8f6e9280f0188bd6a0912f36860040c916d3e49875517f0c7165fdcabd",
-  "size": 3396851,
-  "notes": "Voice typing now runs the full 10 minutes (quiet mic no longer stops it early). Fixes: stray full stops, auto-capital at the start of chat fields, junk next-word guesses, 'a d' becomes 'and'."
+  "versionCode": 16,
+  "versionName": "1.9",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.9.apk",
+  "sha256": "0299fd01cc8c0cebae748f5c8b37e5f1c089819668e1841afc8ddbe70d17f917",
+  "size": 3425523,
+  "notes": "Keyz 1.9: faster, more accurate typing. New on-device language model: smarter next words and completions, context-aware autocorrect with fewer wrong fixes (real names and Pidgin left alone), better missed-space splits, and phrase chips when confident."
 }
