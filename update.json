@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.10",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.10.apk",
-  "sha256": "d1387fcfb9e602c45562be95b4c4ab1059f2130030114d2b27136191f2f4d045",
-  "size": 3777848,
-  "notes": "Keyz 1.10: fewer wrong corrections. A much larger word list means real words and names are left alone, with Nigerian names, places and slang added. Pidgin fixes: 'iam' becomes 'I am', 'imo' at the start becomes 'omo' (Imo State kept). Phone-tested: 0.47% word errors on noisy typing vs Gboard's 3.07%. Word list includes data from wordfreq by Robyn Speer (CC-BY-SA 4.0)."
+  "versionCode": 18,
+  "versionName": "1.11",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.11.apk",
+  "sha256": "04024846e5fe4a40bf4750f05d1896a25079e9ae3889f7d7b8129c496bfde1dc",
+  "size": 3790136,
+  "notes": "Keyz 1.11: backspace undo now sticks (your word stays and isn't corrected again). Faster suggestions that never go blank, with clipboard and ⋯ always on the strip. Shift works like Gboard (double tap for caps lock, shift changes the case of selected text). Hold the mic to retry your last dictation (kept 24 h). New and off by default: grey inline word prediction (test app only for now) and Learn from all my typing (on-device, encrypted, 7 days). wordfreq credit in About."
 }
