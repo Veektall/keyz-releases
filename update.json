@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "1.12",
-  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.12.apk",
-  "sha256": "f2f4118c7d010527668d3c7a57ae699c0e1242639f05e39823456629a2b31cc9",
-  "size": 3802424,
-  "notes": "Keyz 1.12: smarter night training. With Learn from all my typing on, the nightly job now tunes your next-word predictions, tested on typing it held back so it never learns from the answers, and keeps a change only if it helps. The AI model list now updates by itself, so new ChatGPT models (like GPT-6.3 Astra on paid plans) show up without a Keyz update."
+  "versionCode": 21,
+  "versionName": "1.13",
+  "apk": "https://raw.githubusercontent.com/Veektall/keyz-releases/main/apks/Keyz-1.13.apk",
+  "sha256": "b42b4c9ef33de955a1fb23f3e8441fb496308b4082b592fd6957d63a29943109",
+  "size": 3806520,
+  "notes": "Keyz 1.13: copy chips like Gboard. Copy a message and the strip shows the paste chip plus a chip for each phone number, email, link, date, amount, account number, code or address in it; tap one to paste just that item. In the clipboard, long-press a clip to see its chips. Copying a text again shows its chips again. Item chips never show in password or incognito fields."
 }
